@@ -17,3 +17,7 @@ If the score stops moving, check that the match tab is still open and the extens
 For football, enable football in the extension and open the match on SofaScore or FotMob. The overlay follows the match clock, goals and cards. Follow the [football overlay setup guide](https://onairhero.com/guide/football-score-overlay-obs) to connect the match to OBS.
 
 Visit the [official OnAirHero website](https://onairhero.com) for downloads, overlay previews and product details.
+
+## What changed
+
+Every OnAirHero update, newest first: [CHANGELOG.md](CHANGELOG.md) (also at [onairhero.com/whats-new](https://onairhero.com/whats-new)).
