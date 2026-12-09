@@ -2,12 +2,12 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
-## Coming in the next update: Women's team codes and your own commentary
+## Version 1.0.203 — 9 December 2026: Women's team codes and your own commentary
 
 - **Fix: Women's team codes** — Short women's team codes such as SA-W now show the right team: South Africa no longer appears on both sides.
 - **Fix: Your commentary, your stream** — The AI commentator no longer mentions or advertises OnAirHero on your stream; it plays your own shout-out instead, if you set one.
 
-## Coming in the next update: Football Host Show fixes
+## Version 1.0.203 — 9 December 2026: Football Host Show fixes
 
 - **Fix: Host Show side panel** — Every card now comes round while a poll or a prediction runs, the away line-up included.
 - **Fix: League table** — A table card always shows both clubs of the match, even when they are far apart and the card is small.
@@ -20,7 +20,7 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **New: Crop like OBS** — Hold Alt and drag a card's handle in the look designer to crop it, like a source in OBS.
 - **New: Milestone celebrations** — A batter's 50, 100, 150 and 200, and a bowler's 3, 4 and 5 wickets, now get a milestone card: the player's photo, their figures and a congratulations line.
 
-## Coming in the next update: Football Host Show, 3D live pitch and Arabic commentary
+## Version 1.0.202 — 8 December 2026: Football Host Show, 3D live pitch and Arabic commentary
 
 - **App: Football Host Show** — A full-screen football show in the club colours: your camera big, a side panel that changes by itself, and full-screen goals, red cards and VAR. Football page → Host show.
 - **App: Your own look, no real badges** — Switch off real club badges and player photos and the show uses plain emblems. Two white kits still give a coloured screen, and a line-up that is not confirmed yet says PREDICTED.
@@ -33,12 +33,12 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **Fix: No league names** — With the competition switched off, no league name shows on the table, past meetings, alerts or ticker.
 - **Extension: SofaScore and FotMob** — A SofaScore match link works without #id: in it, and FotMob's league table and other live scores load again.
 
-## Coming in the next update: Cleaner match names and a scenes hint
+## Version 1.0.202 — 8 December 2026: Cleaner match names and a scenes hint
 
 - **App: Clean match names from Crex** — Match names no longer end in “Info, Weather Report, Pitch Report & Playing XI”, “summary” or “scorecard” on the overlay and in the stream description.
 - **App: Why scenes may not change** — Video & cams now says when “Change scene by itself” has fewer than two scenes ticked, or when your look places everything the same in every scene.
 
-## Coming in the next update: Style every piece of text
+## Version 1.0.200 — 7 December 2026: Style every piece of text
 
 - **App: Look designer: style each piece of text** — Give the main score, the overs, THIS BALL, the tile labels and numbers or a player's name its own font, size, colour and background, or move it inside its card. Card → Text pieces.
 - **App: Your own background on the stat cards** — Partnership, match situation, worm, team XI and the other stat cards can have your picture, GIF or video behind them, and their own text style. Look → Stat cards.
@@ -50,22 +50,22 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **App: Drag text on the preview, and stat card layouts** — Drag a picked text piece on the preview to move it. Each stat card can have its own place, size and time on screen, or leave the rotation. The pre-match show can take your look's colours.
 - **App: Animated weather and pitch scenes** — The weather icon moves (drifting clouds, rain, turning sun), the temperature counts up and the pitch report comes in sentence by sentence.
 
-## Coming in the next update: Break pages in your look's colours
+## Version 1.0.195 — 7 December 2026: Break pages in your look's colours
 
 - **App: Your colours on the break and rain pages** — In the Look designer, set Panel colours to "This look's colours" on the Break, Innings break or Result page. The stadium picture, rain and live layout stay as they are.
 
-## Coming in the next update: Every scorer and the whole bench
+## Version 1.0.193 — 7 December 2026: Every scorer and the whole bench
 
 - **Football: Every scorer stays readable** — With four or more scorers, the team card and the score bar now show every one, and a player's goals share one line. No name is cut off.
 - **Football: The whole bench in the line-up** — The line-up lists every substitute, not only the first nine.
 - **Football: The live table counts the match once** — In some leagues the live league table gave the winning team three points too many. It now checks whether the match is already counted. This arrives with the next Chrome extension update.
 - **App: Bigger pictures and clips in the Look designer** — Pictures and GIFs can be up to 12 MB and videos up to 32 MB. A video chosen for 4, 6 or WICKET is now kept when you save, and travels with an exported look.
 
-## Coming in the next update: Help when setup gets stuck
+## Version 1.0.189 — 5 December 2026: Help when setup gets stuck
 
 - **App: Stuck on a setup step? Help in one tap** — If a step of the setup guide doesn't work for 3 minutes, it offers help on WhatsApp. The message says which step you are on, so you get the right fix straight away.
 
-## Coming in the next update: Football substitutions done right
+## Version 1.0.188 — 4 December 2026: Football substitutions done right
 
 - **Football: Line-ups follow the substitutions** — When a player comes on, he takes the place of the player who went off in every line-up and on the pitch, with a small arrow. A player sent off is marked red.
 - **Football: A proper substitution card** — Each change shows who came on and who went off, with numbers, pictures and the minute. Two or three changes at once come in one card.
