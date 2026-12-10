@@ -2,6 +2,24 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
+## Version 1.0.205 — 10 December 2026: Two football matches on one stream
+
+- **Football: A second score bar** — Two matches open in Chrome? Turn on Football → A second score bar: the other match's score and clock show under the main bar and light up for its goals.
+- **Fix: No more jumping between matches** — With two match pages open, the overlay used to switch between them every few seconds. Now the newest one is the main match, and the deck can swap them.
+
+## Version 1.0.205 — 10 December 2026: Style every part of the stat lines
+
+- **New: Delay graphics up to 2 minutes** — Video well behind the live score? Delay the graphics by up to 120 seconds: score, goals, cards, subs, VAR, stats and the live pitch all wait for your video.
+- **New: Every part of the stat lines** — In the status line, partnership, last wicket, recent balls and ball speed cards, the figures, details, rate names, over labels and ball chips each get their own font, size and colour.
+- **New: Frames round your text** — Put a square, rounded, pill or slanted frame round the team name or any text piece. It grows and shrinks with the text.
+- **New: Left or right-handed** — Every few seconds the player tag shows how the batter bats and how the bowler bowls (e.g. LEFT HAND BAT), then goes back to ON STRIKE.
+- **New: Stat cards anywhere** — Look designer → add "Stat cards (own place)": the partnership, worm and other stat cards then show in that box, anywhere and at any size, instead of on the match video.
+- **New: Take parts off a stat card** — Look designer → Stat cards → Take off: hide the title bar, player pictures, team logos, labels or numbers on one stat card or on all of them.
+- **Extension: FotMob matches found again** — FotMob changed its match addresses, so the extension stopped picking up FotMob matches. They are found again (update the Chrome extension).
+- **Football: A livelier 3D live pitch** — The teams move up and down with the play and the ball keeps moving. Goals bring a celebration and a kick-off; cards and VAR stop play for a moment.
+- **Football: See-through football screens** — With Background set to See-through, the football pre-match, half-time and full-time screens and the Host Show drop their stadium too: only the panels and your cams show over your own OBS background.
+- **Fix: Head-to-head card: full league names** — In a narrow head-to-head card, the competition now has its own line under the date, so a long league name is no longer cut after a few letters.
+
 ## Version 1.0.203 — 9 December 2026: Women's team codes and your own commentary
 
 - **Fix: Women's team codes** — Short women's team codes such as SA-W now show the right team: South Africa no longer appears on both sides.
