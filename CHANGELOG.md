@@ -5,6 +5,7 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 ## Version 1.0.205 — 10 December 2026: Two football matches on one stream
 
 - **Football: A second score bar** — Two matches open in Chrome? Turn on Football → A second score bar: the other match's score and clock show under the main bar and light up for its goals.
+- **Football: Second score bar: your place, size and look** — Next to the two matches: one button to show it, then where it sits (by the main bar or any edge or corner), its size and look. It works on the Host Show too.
 - **Fix: No more jumping between matches** — With two match pages open, the overlay used to switch between them every few seconds. Now the newest one is the main match, and the deck can swap them.
 
 ## Version 1.0.205 — 10 December 2026: Style every part of the stat lines
