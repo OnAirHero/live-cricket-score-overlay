@@ -2,6 +2,26 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
+## Version 1.0.210 — 12 December 2026: Vertical looks, and Pro looks in football
+
+- **New: Vertical looks for Shorts, TikTok and Reels** — Pro: stream a 1080x1920 look on a second OBS source beside your normal one, for cricket and football. Look designer → Outputs: Landscape only, Landscape + vertical or Vertical only.
+- **New: Stream layout on the Live page** — See which layout is on and switch it from the Live tab (cricket) or the Match tab (football). A new guide with pictures shows the OBS set-up for vertical streams.
+- **New: Pro looks in football and vertical** — The Pro looks gallery now shows every kit on cricket, football and vertical 9:16. Look designer → Start a new look → Your Pro look · vertical 9:16 gives you its vertical version.
+- **Fix: Football text on light Pro kits** — Scorers, league table, shots card, clock and the subs, card and VAR banners now read clearly on the broadcast and mono Pro kits.
+
+## Version 1.0.210 — 12 December 2026: Score format, Test days, own scorecards and more
+
+- **New: All-out scores as 379/10** — Look designer → score band → All out: show an all-out total as 379/10 or 379-10 for either team in any match. Off by default, nothing else changes.
+- **New: Test day, session and DRS** — Add the Test day piece (day, session, overs left in the day) and the DRS reviews left piece (3 in Tests, 2 in ODIs and T20s). Both update by themselves.
+- **New: Text that always fits its box** — THIS BALL never spills out of its box. Text fit (margin, smallest, biggest, one or two lines) for tiles, THIS BALL and stats; each stat tile can keep its own size.
+- **New: Player pictures: zoom and move** — Each player card has its own photo zoom and left/right/up/down, for normal, cut-out and slim pictures. On cut shapes the photo and tag can break out of the box.
+- **New: Bigger moments** — WICKET in the out batter's dimmed box, a big glowing FOUR!/SIX!/WICKET! in THIS BALL, five new player-box animations, match-end congratulations, test buttons for 100/150/200.
+- **New: Exact stat-card timing** — Look designer → Stat cards → Every stat card → A new one every (s): one card every N seconds, on for its own time, nothing in between.
+- **New: Crop like OBS, place the chat** — Alt+drag a side to crop, Shift+drag to stretch, on cards and video/cam windows. Drag and size the chat on screen with the mouse.
+- **New: Own batting and bowling cards** — Theme → Batting & bowling card: your own picture, GIF or video background with the live rows placed where you want. Pre-match pages get backgrounds, fonts, frames and motion.
+- **New: Next batters, real photos, crests, camera help** — A Next batters graphic, a Prefer real photos switch, one crest per country for A, U19 and Women teams, and a clear reason with Try again when a cam can't start.
+- **Football: Guests in the Host show** — Share the host camera with one or two guests: side by side, stacked or one big plus two small, each with its own camera, name strip and on-air glow.
+
 ## Version 1.0.205 — 10 December 2026: Two football matches on one stream
 
 - **Football: A second score bar** — Two matches open in Chrome? Turn on Football → A second score bar: the other match's score and clock show under the main bar and light up for its goals.
