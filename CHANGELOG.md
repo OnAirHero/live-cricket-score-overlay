@@ -2,6 +2,13 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
+## Version 1.0.211 — 14 December 2026: Basketball is here
+
+- **New: Basketball: NBA, WNBA, college and more** — Stream basketball as an unofficial watch-along with a live score that updates by itself. Open the game on NBA.com, ESPN or SofaScore in Chrome with our extension, or pick an ESPN game in the app.
+- **New: A full basketball broadcast** — A full-screen layout with your video window and up to two cams, quarter scores, leaders and game flow, plus before tip-off, break and final screens.
+- **New: A card for every play** — Baskets, threes, dunks, free throws, blocks, steals, fouls, timeouts and subs each get their own card. Big moments get animated banners: runs, lead changes, ties and clutch time.
+- **New: Basketball polls, predictions and your own look** — Chat polls start by themselves (who wins, who scores next, a three in the next 2 minutes, overtime) and viewers predict the final score. Pro: move and style every basketball card in the Look designer.
+
 ## Version 1.0.210 — 12 December 2026: Vertical looks, and Pro looks in football
 
 - **New: Vertical looks for Shorts, TikTok and Reels** — Pro: stream a 1080x1920 look on a second OBS source beside your normal one, for cricket and football. Look designer → Outputs: Landscape only, Landscape + vertical or Vertical only.
