@@ -2,6 +2,16 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
+## Version 1.0.214 — 15 December 2026: Design a look on Free, and a side rail in the deck
+
+- **New: Design your own look on Free** — Free streamers can open the Look designer and design one look as often as they like, with a live preview. Putting it on stream, exporting and more looks are Pro.
+- **App: Every section in a side rail** — The deck's sections are listed down the left, with Settings always in view, and More links is shorter. On a narrow window they wrap into rows, so nothing is hidden.
+- **Football: Match simulation and a new default look** — Video & cams → Match video → Match simulation now works for football. The default football look (no Pro kit) gets a lit score band, glass panels and team-colour stripes.
+- **Cricket: Bowler card, speed and win bar fixes** — The bowler card shows the bowling type and only that bowler's own speed. The SPEED piece goes off by itself. The win bar works on Crex's new page once the extension updates.
+- **Cricket: A teams and stat cards** — England A and India A, women's sides included, show with their own names and flags. A vertical-only stream follows the vertical look's stat card timing.
+- **App: Crop player pictures** — Crop a player's picture in the player cards, and put the player tag outside the card.
+- **Fix: Steadier app and licence** — Write my YouTube title no longer blanks the app, and a panel that breaks shows Try again in its place. Freeing a PC on My subscription now takes Pro off that PC within minutes.
+
 ## Version 1.0.211 — 14 December 2026: Basketball is here
 
 - **New: Basketball: NBA, WNBA, college and more** — Stream basketball as an unofficial watch-along with a live score that updates by itself. Open the game on NBA.com, ESPN or SofaScore in Chrome with our extension, or pick an ESPN game in the app.
