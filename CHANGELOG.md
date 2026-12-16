@@ -2,6 +2,18 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
+## Version 1.0.217 — 16 December 2026: Cards after every over, and crowd sounds on 4, 6 and W
+
+- **New: Cards after every over** — Graphics → Smart → Cards after every over shows the batting, bowling and partnerships cards one after another when an over ends. A card with nothing yet is skipped.
+- **New: Crowd tracks on a 4, 6 or wicket** — Tick Play on 4 / 6 / wicket on any crowd track, built-in or your own, and set its level. It plays with the event sound and fades out after a few seconds.
+- **Cricket: Toss in the status line** — Look designer → Status line → Toss shows the toss after the run rates. Toss wording can read TEAM OPT TO BOWL, on the toss card too.
+- **App: Move runs and balls on player cards** — In the Look designer, the runs and the balls on player cards move with their own X and Y, in the preview and in OBS.
+- **Football: Hide goals from other matches** — Football → What is on screen → Show goals from other matches: turn it off and goals in other matches no longer pop up on your stream.
+- **Football: Steadier FotMob, goal pop-up off your cams** — Scores keep coming when FotMob's page asks for a check, and the GOAL pop-up no longer covers your cams.
+- **Cricket: Crex breaks, player profiles and speed** — On Crex, drinks and innings breaks show their screens again, batting hand and bowling type are back, and the last ball of an over keeps its speed.
+- **Cricket: New batter card, runs per over and worm** — The new batter card shows the live score in big tiles when no career figures come. Runs per over and the worm no longer freeze on Crex once the extension updates.
+- **Fix: Steadier overlay** — The overlay no longer goes blank, change-of-ends cards follow your look's timing, the speed box never shows empty, and a stat card on a cam keeps your face cam in view.
+
 ## Version 1.0.214 — 15 December 2026: Design a look on Free, and a side rail in the deck
 
 - **New: Design your own look on Free** — Free streamers can open the Look designer and design one look as often as they like, with a live preview. Putting it on stream, exporting and more looks are Pro.
