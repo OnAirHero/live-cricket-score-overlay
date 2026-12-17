@@ -2,14 +2,14 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
-## Version 1.0.218 — 17 December 2026: Football shortcuts, Stream Deck buttons and a steadier AI voice
+## Version 1.0.220 — 17 December 2026: Football shortcuts, Stream Deck buttons and a steadier AI voice
 
 - **Football: Keyboard shortcuts for football graphics** — Football → Keyboard shortcuts: Ctrl+Shift+F1 to F8 show or hide match stats, line-ups, momentum, the live pitch and player of the match, even with OBS in front. Change or switch off keys there.
 - **Football: Stream Deck and Streamer.bot buttons** — Football → Stream Deck and Streamer.bot links gives one link per graphic with a Copy button. Put it on a Stream Deck Website button or a Streamer.bot Fetch URL action.
 - **Football: Vertical keeps its own look with the Host Show** — With Host show as your main football screen, the vertical output now keeps its own vertical look. The Host Show changes the landscape output only.
 - **Fix: AI voice keeps talking** — When Google's voice models reach their daily limit or are switched off, the AI commentary moves to the Gemini Live voice instead of going quiet.
 
-## Version 1.0.217 — 16 December 2026: Cards after every over, and crowd sounds on 4, 6 and W
+## Version 1.0.220 — 17 December 2026: Cards after every over, and crowd sounds on 4, 6 and W
 
 - **New: Cards after every over** — Graphics → Smart → Cards after every over shows the batting, bowling and partnerships cards one after another when an over ends. A card with nothing yet is skipped.
 - **New: Crowd tracks on a 4, 6 or wicket** — Tick Play on 4 / 6 / wicket on any crowd track, built-in or your own, and set its level. It plays with the event sound and fades out after a few seconds.
@@ -21,7 +21,7 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **Cricket: New batter card, runs per over and worm** — The new batter card shows the live score in big tiles when no career figures come. Runs per over and the worm no longer freeze on Crex once the extension updates.
 - **Fix: Steadier overlay** — The overlay no longer goes blank, change-of-ends cards follow your look's timing, the speed box never shows empty, and a stat card on a cam keeps your face cam in view.
 
-## Version 1.0.214 — 15 December 2026: Design a look on Free, and a side rail in the deck
+## Version 1.0.220 — 17 December 2026: Design a look on Free, and a side rail in the deck
 
 - **New: Design your own look on Free** — Free streamers can open the Look designer and design one look as often as they like, with a live preview. Putting it on stream, exporting and more looks are Pro.
 - **App: Every section in a side rail** — The deck's sections are listed down the left, with Settings always in view, and More links is shorter. On a narrow window they wrap into rows, so nothing is hidden.
@@ -31,21 +31,21 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **App: Crop player pictures** — Crop a player's picture in the player cards, and put the player tag outside the card.
 - **Fix: Steadier app and licence** — Write my YouTube title no longer blanks the app, and a panel that breaks shows Try again in its place. Freeing a PC on My subscription now takes Pro off that PC within minutes.
 
-## Version 1.0.211 — 14 December 2026: Basketball is here
+## Version 1.0.220 — 17 December 2026: Basketball is here
 
 - **New: Basketball: NBA, WNBA, college and more** — Stream basketball as an unofficial watch-along with a live score that updates by itself. Open the game on NBA.com, ESPN or SofaScore in Chrome with our extension, or pick an ESPN game in the app.
 - **New: A full basketball broadcast** — A full-screen layout with your video window and up to two cams, quarter scores, leaders and game flow, plus before tip-off, break and final screens.
 - **New: A card for every play** — Baskets, threes, dunks, free throws, blocks, steals, fouls, timeouts and subs each get their own card. Big moments get animated banners: runs, lead changes, ties and clutch time.
 - **New: Basketball polls, predictions and your own look** — Chat polls start by themselves (who wins, who scores next, a three in the next 2 minutes, overtime) and viewers predict the final score. Pro: move and style every basketball card in the Look designer.
 
-## Version 1.0.210 — 12 December 2026: Vertical looks, and Pro looks in football
+## Version 1.0.220 — 17 December 2026: Vertical looks, and Pro looks in football
 
 - **New: Vertical looks for Shorts, TikTok and Reels** — Pro: stream a 1080x1920 look on a second OBS source beside your normal one, for cricket and football. Look designer → Outputs: Landscape only, Landscape + vertical or Vertical only.
 - **New: Stream layout on the Live page** — See which layout is on and switch it from the Live tab (cricket) or the Match tab (football). A new guide with pictures shows the OBS set-up for vertical streams.
 - **New: Pro looks in football and vertical** — The Pro looks gallery now shows every kit on cricket, football and vertical 9:16. Look designer → Start a new look → Your Pro look · vertical 9:16 gives you its vertical version.
 - **Fix: Football text on light Pro kits** — Scorers, league table, shots card, clock and the subs, card and VAR banners now read clearly on the broadcast and mono Pro kits.
 
-## Version 1.0.210 — 12 December 2026: Score format, Test days, own scorecards and more
+## Version 1.0.220 — 17 December 2026: Score format, Test days, own scorecards and more
 
 - **New: All-out scores as 379/10** — Look designer → score band → All out: show an all-out total as 379/10 or 379-10 for either team in any match. Off by default, nothing else changes.
 - **New: Test day, session and DRS** — Add the Test day piece (day, session, overs left in the day) and the DRS reviews left piece (3 in Tests, 2 in ODIs and T20s). Both update by themselves.
@@ -58,13 +58,13 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **New: Next batters, real photos, crests, camera help** — A Next batters graphic, a Prefer real photos switch, one crest per country for A, U19 and Women teams, and a clear reason with Try again when a cam can't start.
 - **Football: Guests in the Host show** — Share the host camera with one or two guests: side by side, stacked or one big plus two small, each with its own camera, name strip and on-air glow.
 
-## Version 1.0.205 — 10 December 2026: Two football matches on one stream
+## Version 1.0.220 — 17 December 2026: Two football matches on one stream
 
 - **Football: A second score bar** — Two matches open in Chrome? Turn on Football → A second score bar: the other match's score and clock show under the main bar and light up for its goals.
 - **Football: Second score bar: your place, size and look** — Next to the two matches: one button to show it, then where it sits (by the main bar or any edge or corner), its size and look. It works on the Host Show too.
 - **Fix: No more jumping between matches** — With two match pages open, the overlay used to switch between them every few seconds. Now the newest one is the main match, and the deck can swap them.
 
-## Version 1.0.205 — 10 December 2026: Style every part of the stat lines
+## Version 1.0.220 — 17 December 2026: Style every part of the stat lines
 
 - **New: Delay graphics up to 2 minutes** — Video well behind the live score? Delay the graphics by up to 120 seconds: score, goals, cards, subs, VAR, stats and the live pitch all wait for your video.
 - **New: Every part of the stat lines** — In the status line, partnership, last wicket, recent balls and ball speed cards, the figures, details, rate names, over labels and ball chips each get their own font, size and colour.
@@ -77,12 +77,12 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **Football: See-through football screens** — With Background set to See-through, the football pre-match, half-time and full-time screens and the Host Show drop their stadium too: only the panels and your cams show over your own OBS background.
 - **Fix: Head-to-head card: full league names** — In a narrow head-to-head card, the competition now has its own line under the date, so a long league name is no longer cut after a few letters.
 
-## Version 1.0.203 — 9 December 2026: Women's team codes and your own commentary
+## Version 1.0.220 — 17 December 2026: Women's team codes and your own commentary
 
 - **Fix: Women's team codes** — Short women's team codes such as SA-W now show the right team: South Africa no longer appears on both sides.
 - **Fix: Your commentary, your stream** — The AI commentator no longer mentions or advertises OnAirHero on your stream; it plays your own shout-out instead, if you set one.
 
-## Version 1.0.203 — 9 December 2026: Football Host Show fixes
+## Version 1.0.220 — 17 December 2026: Football Host Show fixes
 
 - **Fix: Host Show side panel** — Every card now comes round while a poll or a prediction runs, the away line-up included.
 - **Fix: League table** — A table card always shows both clubs of the match, even when they are far apart and the card is small.
@@ -95,7 +95,7 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **New: Crop like OBS** — Hold Alt and drag a card's handle in the look designer to crop it, like a source in OBS.
 - **New: Milestone celebrations** — A batter's 50, 100, 150 and 200, and a bowler's 3, 4 and 5 wickets, now get a milestone card: the player's photo, their figures and a congratulations line.
 
-## Version 1.0.202 — 8 December 2026: Football Host Show, 3D live pitch and Arabic commentary
+## Version 1.0.220 — 17 December 2026: Football Host Show, 3D live pitch and Arabic commentary
 
 - **App: Football Host Show** — A full-screen football show in the club colours: your camera big, a side panel that changes by itself, and full-screen goals, red cards and VAR. Football page → Host show.
 - **App: Your own look, no real badges** — Switch off real club badges and player photos and the show uses plain emblems. Two white kits still give a coloured screen, and a line-up that is not confirmed yet says PREDICTED.
@@ -108,12 +108,12 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **Fix: No league names** — With the competition switched off, no league name shows on the table, past meetings, alerts or ticker.
 - **Extension: SofaScore and FotMob** — A SofaScore match link works without #id: in it, and FotMob's league table and other live scores load again.
 
-## Version 1.0.202 — 8 December 2026: Cleaner match names and a scenes hint
+## Version 1.0.220 — 17 December 2026: Cleaner match names and a scenes hint
 
 - **App: Clean match names from Crex** — Match names no longer end in “Info, Weather Report, Pitch Report & Playing XI”, “summary” or “scorecard” on the overlay and in the stream description.
 - **App: Why scenes may not change** — Video & cams now says when “Change scene by itself” has fewer than two scenes ticked, or when your look places everything the same in every scene.
 
-## Version 1.0.200 — 7 December 2026: Style every piece of text
+## Version 1.0.220 — 17 December 2026: Style every piece of text
 
 - **App: Look designer: style each piece of text** — Give the main score, the overs, THIS BALL, the tile labels and numbers or a player's name its own font, size, colour and background, or move it inside its card. Card → Text pieces.
 - **App: Your own background on the stat cards** — Partnership, match situation, worm, team XI and the other stat cards can have your picture, GIF or video behind them, and their own text style. Look → Stat cards.
@@ -125,22 +125,22 @@ Every update of [OnAirHero](https://onairhero.com), the live cricket and footbal
 - **App: Drag text on the preview, and stat card layouts** — Drag a picked text piece on the preview to move it. Each stat card can have its own place, size and time on screen, or leave the rotation. The pre-match show can take your look's colours.
 - **App: Animated weather and pitch scenes** — The weather icon moves (drifting clouds, rain, turning sun), the temperature counts up and the pitch report comes in sentence by sentence.
 
-## Version 1.0.195 — 7 December 2026: Break pages in your look's colours
+## Version 1.0.220 — 17 December 2026: Break pages in your look's colours
 
 - **App: Your colours on the break and rain pages** — In the Look designer, set Panel colours to "This look's colours" on the Break, Innings break or Result page. The stadium picture, rain and live layout stay as they are.
 
-## Version 1.0.193 — 7 December 2026: Every scorer and the whole bench
+## Version 1.0.220 — 17 December 2026: Every scorer and the whole bench
 
 - **Football: Every scorer stays readable** — With four or more scorers, the team card and the score bar now show every one, and a player's goals share one line. No name is cut off.
 - **Football: The whole bench in the line-up** — The line-up lists every substitute, not only the first nine.
 - **Football: The live table counts the match once** — In some leagues the live league table gave the winning team three points too many. It now checks whether the match is already counted. This arrives with the next Chrome extension update.
 - **App: Bigger pictures and clips in the Look designer** — Pictures and GIFs can be up to 12 MB and videos up to 32 MB. A video chosen for 4, 6 or WICKET is now kept when you save, and travels with an exported look.
 
-## Version 1.0.189 — 5 December 2026: Help when setup gets stuck
+## Version 1.0.220 — 17 December 2026: Help when setup gets stuck
 
 - **App: Stuck on a setup step? Help in one tap** — If a step of the setup guide doesn't work for 3 minutes, it offers help on WhatsApp. The message says which step you are on, so you get the right fix straight away.
 
-## Version 1.0.188 — 4 December 2026: Football substitutions done right
+## Version 1.0.220 — 17 December 2026: Football substitutions done right
 
 - **Football: Line-ups follow the substitutions** — When a player comes on, he takes the place of the player who went off in every line-up and on the pitch, with a small arrow. A player sent off is marked red.
 - **Football: A proper substitution card** — Each change shows who came on and who went off, with numbers, pictures and the minute. Two or three changes at once come in one card.
