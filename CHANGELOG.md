@@ -2,6 +2,13 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
+## Version 1.0.218 — 17 December 2026: Football shortcuts, Stream Deck buttons and a steadier AI voice
+
+- **Football: Keyboard shortcuts for football graphics** — Football → Keyboard shortcuts: Ctrl+Shift+F1 to F8 show or hide match stats, line-ups, momentum, the live pitch and player of the match, even with OBS in front. Change or switch off keys there.
+- **Football: Stream Deck and Streamer.bot buttons** — Football → Stream Deck and Streamer.bot links gives one link per graphic with a Copy button. Put it on a Stream Deck Website button or a Streamer.bot Fetch URL action.
+- **Football: Vertical keeps its own look with the Host Show** — With Host show as your main football screen, the vertical output now keeps its own vertical look. The Host Show changes the landscape output only.
+- **Fix: AI voice keeps talking** — When Google's voice models reach their daily limit or are switched off, the AI commentary moves to the Gemini Live voice instead of going quiet.
+
 ## Version 1.0.217 — 16 December 2026: Cards after every over, and crowd sounds on 4, 6 and W
 
 - **New: Cards after every over** — Graphics → Smart → Cards after every over shows the batting, bowling and partnerships cards one after another when an over ends. A card with nothing yet is skipped.
