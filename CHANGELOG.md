@@ -2,6 +2,15 @@
 
 Every update of [OnAirHero](https://onairhero.com), the live cricket and football score overlay for OBS Studio: TV-style scoreboards, player cards, 4 / 6 / wicket banners, AI commentary and match graphics for YouTube, Facebook and TikTok live streams. The app updates itself; the newest version is always on the [download page](https://onairhero.com/download). The same history, with every version, is at [onairhero.com/whats-new](https://onairhero.com/whats-new).
 
+## Version 1.0.228 — 19 December 2026: Your own ticker, every goal scorer, and cams per output
+
+- **New: Choose what the ticker says** — Match → Ticker: what it shows. Switch each part on or off, add your own lines, and use values like the score or your sponsor's name. Works in cricket, football and basketball.
+- **New: Hide a cam on vertical only** — Open your vertical look in the Look designer, click Cam 1 or Cam 2 and turn off Show on vertical. The frame and name plate go there only; your landscape output keeps the cam.
+- **Fix: Vertical look changes show at once** — Saving a vertical look while you are live now updates the vertical source in OBS straight away. Before, cricket streams had to refresh it by hand.
+- **Football: Every goal scorer in the Host Show bar** — The Host Show score bar now names every scorer instead of “+1”. Long lists take more lines and smaller text, so no name is cut off.
+- **Cricket: Over-end cards no longer get skipped** — When the score page jumps from 5.5 to 6.1, or the next ball comes quickly, the cards at the end of the over still show.
+- **Fix: Player photos in front of the frame** — A frame picture on a player card no longer covers the player's photo. To put the frame on top again, use the Player photo switch in the Look designer.
+
 ## Version 1.0.220 — 17 December 2026: Football shortcuts, Stream Deck buttons and a steadier AI voice
 
 - **Football: Keyboard shortcuts for football graphics** — Football → Keyboard shortcuts: Ctrl+Shift+F1 to F8 show or hide match stats, line-ups, momentum, the live pitch and player of the match, even with OBS in front. Change or switch off keys there.
